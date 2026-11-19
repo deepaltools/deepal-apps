@@ -138,8 +138,8 @@
       "id": "deepal-cockpit",
       "package": "com.deepalcockpit.app",
       "name": "Deepal Cockpit",
-      "tagline": "Яндекс на проекции, разделение экрана, данные машины",
-      "description": "Навигация Яндекс Навигатора на лобовой проекции: стрелки манёвров, полосы, светофор с отсчётом, ограничение скорости и камеры. Разделение экрана на два приложения, подробные данные машины, автозапуск при включении.\n\nCockpit работает по коду активации, один код на одну машину. Купить код — на deepaltools.com. Первая установка идёт с компьютера через Deepal Cockpit Installer, а обновления приходят сюда, в магазин.\n\nПриложение стороннее и к компании Changan отношения не имеет.",
+      "tagline": "Навигация на проекции, разделение экрана, данные машины",
+      "description": "Выводит Яндекс Навигатор, 2ГИС и Waze на лобовую проекцию: стрелки манёвров, полосы, светофор с отсчётом, ограничение скорости, камеры и миникарта с пробками. Разделение экрана на два приложения, подробные данные машины, автозапуск при включении.\n\nCockpit работает по коду активации — один код на одну машину. Купить лицензию можно в Telegram-боте @DeepalToolsBot, а почитать подробнее — на deepaltools.com. Первая установка идёт с компьютера через Deepal Cockpit Installer, а обновления приходят сюда, в магазин.\n\nПриложение стороннее и к компании Changan отношения не имеет.",
       "developer": "Deepal Tools",
       "category": "Управление автомобилем",
       "icon": "https://raw.githubusercontent.com/deepaltools/deepal-apps/main/icons/deepal-cockpit.png?v=2",
@@ -254,6 +254,71 @@
       "source": {
         "kind": "deepaltools",
         "app": "dgis"
+      },
+      "requirements": {
+        "minSdk": 30,
+        "abi": [
+          "arm64-v8a"
+        ]
+      },
+      "signature": {
+        "sha256": "DA:6F:9A:2C:41:01:A6:21:C8:08:34:99:C6:88:28:1D:85:ED:16:30:A9:81:92:B7:91:DC:F9:EE:42:92:FF:C9"
+      },
+      "signatureSha256": "da6f9a2c4101a621c8083499c688281d85ed1630a98192b791dcf9ee4292ffc9",
+      "links": {
+        "site": "https://deepaltools.com/cockpit/",
+        "channel": "https://t.me/deepal_tools"
+      }
+    },
+    {
+      "id": "microg",
+      "package": "app.revanced.android.gms",
+      "name": "microG",
+      "tagline": "Службы для работы Waze на машине",
+      "description": "Облегчённая замена сервисов Google Play (сборка ReVanced GmsCore), проверенная для работы Waze на головном устройстве Deepal без штатных сервисов Google.\n\nВсе необходимые переключатели уже включены из коробки — открывать и настраивать ничего не нужно. Магазин следит, чтобы стояла именно эта проверенная версия: если в машине окажется другая сборка microG, магазин предложит переустановить нужную.\n\nДоступен владельцам Deepal Cockpit: магазин берёт лицензию у Cockpit на этой машине.",
+      "developer": "ReVanced / microG",
+      "category": "Система",
+      "icon": "https://raw.githubusercontent.com/deepaltools/deepal-apps/main/icons/microg.png",
+      "pinVersion": true,
+      "source": {
+        "kind": "deepaltools",
+        "app": "microg"
+      },
+      "requirements": {
+        "minSdk": 30,
+        "abi": [
+          "arm64-v8a"
+        ]
+      },
+      "signature": {
+        "sha256": "D7:32:E4:05:5C:97:F8:D7:A4:31:70:A6:DC:73:7D:C7:1B:6F:3E:04:10:94:0E:1B:37:06:C6:AD:E1:FF:34:88"
+      },
+      "signatureSha256": "d732e4055c97f8d7a43170a6dc737dc71b6f3e0410940e1b3706c6ade1ff3488",
+      "links": {
+        "site": "https://deepaltools.com/cockpit/",
+        "channel": "https://t.me/deepal_tools"
+      }
+    },
+    {
+      "id": "waze",
+      "package": "com.waze",
+      "name": "Waze",
+      "tagline": "Навигация Waze и пробки на лобовой проекции",
+      "description": "Waze с крупным интерфейсом под экран машины и выводом на лобовую проекцию через Deepal Cockpit: стрелки манёвров, расстояние, полосы движения, камеры, лимит скорости и плавная миникарта с живыми пробками и автомасштабом.\n\nДля работы требуется пакет microG из этого магазина — сначала установите карточку microG, после чего откроется установка Waze. Если в машине уже стоит обычный Waze из другого источника, магазин сам предложит удалить его перед установкой.\n\nДоступен владельцам Deepal Cockpit: магазин берёт лицензию у Cockpit на этой машине.",
+      "developer": "Deepal Tools",
+      "category": "Навигация",
+      "icon": "https://raw.githubusercontent.com/deepaltools/deepal-apps/main/icons/waze.png",
+      "requires": {
+        "appId": "microg",
+        "package": "app.revanced.android.gms",
+        "label": "microG",
+        "versionCode": 240913008,
+        "exactVersion": true,
+        "signatureSha256": "d732e4055c97f8d7a43170a6dc737dc71b6f3e0410940e1b3706c6ade1ff3488"
+      },
+      "source": {
+        "kind": "deepaltools",
+        "app": "waze"
       },
       "requirements": {
         "minSdk": 30,
