@@ -313,7 +313,7 @@
         "package": "app.revanced.android.gms",
         "label": "microG",
         "versionCode": 240913008,
-        "exactVersion": true,
+        "exactVersion": false,
         "signatureSha256": "d732e4055c97f8d7a43170a6dc737dc71b6f3e0410940e1b3706c6ade1ff3488"
       },
       "source": {
